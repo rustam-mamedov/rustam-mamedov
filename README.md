@@ -1,6 +1,6 @@
 ### Hi, I'm Rustam 🦝
 
-Backend engineer, 10+ years in. I build trading systems and on-chain data pipelines for Solana and EVM chains.
+Backend engineer, 10+ years in. I build trading systems and on-chain data pipelines for Solana and EVM chains.<br>
 Co-founder and CTO at **Alpha One**, a multi-chain trading terminal.
 
 `TypeScript` `Node.js` `NestJS` `PostgreSQL` `ClickHouse` `Redis` `RabbitMQ`
@@ -13,11 +13,11 @@ Co-founder and CTO at **Alpha One**, a multi-chain trading terminal.
 
 #### FAQ
 
-**Why a raccoon?**
+**Why a raccoon?**<br>
 Works at night, digs through logs, washes all input before use.
 
-**Exactly-once delivery?**
+**Exactly-once delivery?**<br>
 Doesn't exist. Idempotency does.
 
-**How fast is fast enough?**
+**How fast is fast enough?**<br>
 Solana makes a block every 400 ms. My team cut ingestion from ~320 to ~175 ms, which leaves 225 ms for coffee.
